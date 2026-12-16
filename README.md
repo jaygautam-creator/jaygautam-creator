@@ -29,11 +29,11 @@ AI & ML undergraduate (B.Tech CS, 2023–27). I build **LLM agents and RAG pipel
 | **[RSNA Knee Abnormality Detection](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection)** | **#472** of 6,299 | Top 8% | Final |
 | **[ARC Prize 2026 - ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2)** | **#361** of 3,543 | Top 11% | Final |
 | **[ARC Prize 2026 - ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3)** | **#903** of 4,923 | Top 19% | Final |
-| **[Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation)** | **#1,577** of 4,941 | Top 32% | Live · ends 20 Jan 2027 |
+| **[Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation)** | **#1,636** of 4,993 | Top 33% | Live · ends 20 Jan 2027 |
 | **[Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent)** | **#3,429** of 7,142 | Top 49% | Final |
-| **[Enveda CASMI 2026 - Molecule ID From Mass Spectra](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra)** | **#3,846** of 7,424 | Top 52% | Final |
+| **[Enveda CASMI 2026 - Molecule ID From Mass Spectra](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra)** | **#3,745** of 7,275 | Top 52% | Final |
 
-<sub>Public-leaderboard ranks, refreshed daily from the Kaggle API · last updated 15 Dec 2026</sub>
+<sub>Public-leaderboard ranks, refreshed daily from the Kaggle API · last updated 16 Dec 2026</sub>
 <!-- KAGGLE:END -->
 
 <br>
