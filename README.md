@@ -7,13 +7,20 @@
 
 <br>
 
-AI & ML undergraduate (B.Tech CS, 2023–27). I build **LLM agents and RAG pipelines**, **computer-vision models**, and **applied ML** — and I care most about the evaluation: baselines, ablations, confidence intervals, and hand-built test sets that show where a model fails, not just where it shines.
+**Jr. ML/AI Engineer** at **Halo Hues Studios Pvt. Ltd.** (Hyderabad) & B.Tech CS (AI & ML) undergraduate (2023–27). I build **generative-AI pipelines** (ComfyUI text-to-image, image-to-image, and image-to-video workflows), **LLM agents and RAG systems**, and **computer-vision models** — and I care most about the evaluation: baselines, ablations, confidence intervals, and hand-built test sets that show where a model fails, not just where it shines.
+
+<br>
+
+### ◆ &nbsp;Experience
+
+- **Jr. ML/AI Engineer — Halo Hues Studios Pvt. Ltd.** · Dec 2026 – Present · Hyderabad — Building ComfyUI image- and video-generation workflows and ML pipelines for text-to-image, image-to-image, and image-to-video.
+- **App Development Intern — Edverb** · Feb 2026 – Apr 2026 · Surat — Integrated REST APIs connecting Flutter frontends to backend services (3+ shipped customer features); resolved cross-platform Android/iOS rendering issues.
 
 <br>
 
 ### ◆ &nbsp;Published research
 
-**[A Hard Verbatim-Evidence Gate as the Precondition for Multi-Agent Claim Verification](https://doi.org/10.5281/zenodo.22978023)** — co-authored preprint on [Zenodo](https://doi.org/10.5281/zenodo.22978023) (DOI `10.5281/zenodo.22978023`, Sep 2026). Requiring every verdict to quote a verbatim source span raised the hallucination-catch rate from **60.3% → 82.8%** on SciFact (paired Δ +22.4 pp, 95% CI [12.1, 33.3]). Built into [Aletheia](https://github.com/jaygautam-creator/Aletheia).
+**[A Hard Verbatim-Evidence Gate as the Precondition for Multi-Agent Claim Verification](https://doi.org/10.5281/zenodo.22978023)** — co-authored preprint on [Zenodo](https://doi.org/10.5281/zenodo.22978023) (DOI `10.5281/zenodo.22978023`, Sep 2026). Requiring every verdict to quote a verbatim source span raised the hallucination-catch rate from **60.3% → 82.8%** on SciFact/FEVER (paired Δ +22.4 pp, 95% CI [12.1, 33.3]) on an 8B-parameter model. Built into [Aletheia](https://github.com/jaygautam-creator/Aletheia).
 
 <br>
 
@@ -59,7 +66,6 @@ AI & ML undergraduate (B.Tech CS, 2023–27). I build **LLM agents and RAG pipel
 | `06` | **[Dyla](https://github.com/jaygautam-creator/dyla-stump-the-model)** | Visual search for jewellery — CLIP embeddings + FAISS over 7,000+ catalogue photos, evaluated per condition on hand-shot hard phone photos. [Live →](https://frontend-neon-nine-bl3oyccpzz.vercel.app) |
 | `07` | **[CuraLens](https://github.com/jaygautam-creator/CuraLens)** | Medical image screening — MobileNetV2 transfer-learning classifiers for oral and skin images with Grad-CAM heatmaps and risk scoring; 0.92–0.95 held-out validation AUC. |
 | `08` | **[Real-Time Parking Detection](https://github.com/jaygautam-creator/real-time-faculty-parking)** | Computer-vision occupancy pipeline streamed to a live dashboard. Top 10 of 500+ at the IIT Madras Hackathon 2023. |
-
 | `09` | **[Dadi](https://github.com/jaygautam-creator/dadi)** | Voice AI honeypot for phone scams in India — answers in Hinglish, keeps the scammer talking, and turns each call into fraud intel and a draft cybercrime complaint. [Live →](https://dadi-teal.vercel.app) |
 | `10` | **[Voice-first dental assistant](https://github.com/jaygautam-creator/viscan-voice-assistant)** | Proof of concept on synthetic data — report retrieval, dictation to grounded drafts and cited follow-ups. The LLM proposes, deterministic code decides. |
 
@@ -74,7 +80,7 @@ AI & ML undergraduate (B.Tech CS, 2023–27). I build **LLM agents and RAG pipel
   <img alt="Python, scikit-learn, TensorFlow, OpenCV, Anaconda, FastAPI, PostgreSQL, Docker, Linux, Git, TypeScript, React, Next.js" src="assets/toolkit-light.svg" height="48">
 </picture>
 
-<sub>**LLMs & agents** RAG · hybrid retrieval (pgvector) · LangGraph · MCP · Claude / Gemini / OpenAI APIs &nbsp;·&nbsp; **ML** scikit-learn · LightGBM · Pandas &nbsp;·&nbsp; **Vision** OpenCV · MobileNetV2 / EfficientNet · Grad-CAM · CLIP / FAISS &nbsp;·&nbsp; **Evaluation** CV & bootstrap CIs · baselines & ablations · calibration</sub>
+<sub>**Generative AI & agents** ComfyUI · RAG & hybrid retrieval (pgvector) · LangGraph · MCP · Claude / Gemini / OpenAI APIs &nbsp;·&nbsp; **ML** TensorFlow · scikit-learn · LightGBM · Pandas &nbsp;·&nbsp; **Vision** OpenCV · MobileNetV2 / EfficientNet · Grad-CAM · CLIP / FAISS &nbsp;·&nbsp; **Backend & deploy** FastAPI · Flask · PostgreSQL · Docker · Render · Vercel &nbsp;·&nbsp; **Certifications** AWS Academy (GenAI & Cloud Foundations) · NPTEL Elite (HCI 87%, Healthcare Entr. 96%) · Claude 101</sub>
 
 <br>
 
