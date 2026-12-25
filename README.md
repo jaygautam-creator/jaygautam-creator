@@ -1,4 +1,4 @@
-<a href="https://jaygautamportfolio.netlify.app">
+<a href="https://jaygautam-portfolio.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg">
     <img alt="Jay Gautam — I build AI agents that act on evidence, and the harnesses that prove where they fail." src="assets/masthead-light.svg" width="100%">
@@ -87,7 +87,7 @@
 ---
 
 <p align="center">
-<a href="https://jaygautamportfolio.netlify.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+<a href="https://jaygautam-portfolio.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
 <a href="https://www.kaggle.com/jaygautam007">Kaggle</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/jay-gautam-coder">LinkedIn</a> &nbsp;·&nbsp;
 <a href="https://gautamjay.blogspot.com">Blog</a> &nbsp;·&nbsp;
