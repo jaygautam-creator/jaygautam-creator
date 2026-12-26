@@ -34,13 +34,13 @@
 | Competition | Rank | Standing | Status |
 |:--|--:|:-:|:--|
 | **[RSNA Knee Abnormality Detection](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection)** | **#472** of 6,299 | Top 8% | Final |
-| **[Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation)** | **#474** of 5,615 | Top 9% | Live · ends 20 Jan 2027 |
+| **[Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation)** | **#540** of 5,676 | Top 10% | Live · ends 20 Jan 2027 |
 | **[ARC Prize 2026 - ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2)** | **#361** of 3,543 | Top 11% | Final |
 | **[ARC Prize 2026 - ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3)** | **#903** of 4,923 | Top 19% | Final |
 | **[Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent)** | **#3,428** of 7,139 | Top 49% | Final |
 | **[Enveda CASMI 2026 - Molecule ID From Mass Spectra](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra)** | **#3,745** of 7,275 | Top 52% | Final |
 
-<sub>Public-leaderboard ranks, refreshed daily from the Kaggle API · last updated 25 Dec 2026</sub>
+<sub>Public-leaderboard ranks, refreshed daily from the Kaggle API · last updated 26 Dec 2026</sub>
 <!-- KAGGLE:END -->
 
 <br>
